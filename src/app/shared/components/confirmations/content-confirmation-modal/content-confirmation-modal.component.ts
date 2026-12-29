@@ -87,15 +87,12 @@ export class ContentConfirmationModalComponent implements OnInit, OnDestroy {
       return;
     }
 
-    this.invitationStateService.setLoading(true);
     this.invitationService.getInvitationInfo(this.token).subscribe({
       next: (response) => {
         this.invitationStateService.setInvitationData(response);
-        this.invitationStateService.setLoading(false);
       },
       error: (error) => {
         console.error('Error al recargar datos de invitación:', error);
-        this.invitationStateService.setLoading(false);
       }
     });
   }
@@ -234,11 +231,6 @@ export class ContentConfirmationModalComponent implements OnInit, OnDestroy {
     this.nameCurrent = '';
     this.listName = this.hostName ? [this.hostName] : [];
     this.registrationSent = false;
-  }
-
-  onClose() {
-    this.reset();
-    this.closeModal.emit();
   }
 
   private notify(kind: 'error' | 'info' | 'success', message: string): void {

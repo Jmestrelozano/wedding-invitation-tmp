@@ -128,10 +128,9 @@ cardHeading: '#8B6F4A'
 
 1. Crea `src/app/themes/template-<nombre>.theme.ts`.
 2. Agrega el tema al tipo `ThemeName`.
-3. Regístralo en `src/app/themes/themes.ts`.
-4. Agrega el tema en `THEMES` dentro de `scripts/select-theme.js`.
-5. Agrega su mapeo de colores en `THEME_COLOR_MAPS` dentro de `scripts/generate-theme-assets.js`.
-6. Agrega un script opcional en `package.json`, por ejemplo:
+3. Agrega el tema en `THEMES` dentro de `scripts/select-theme.js`.
+4. Agrega su mapeo de colores en `THEME_COLOR_MAPS` dentro de `scripts/generate-theme-assets.js`.
+5. Agrega un script opcional en `package.json`, por ejemplo:
 
 ```json
 "theme:nuevo": "node scripts/select-theme.js hojas-nuevo"

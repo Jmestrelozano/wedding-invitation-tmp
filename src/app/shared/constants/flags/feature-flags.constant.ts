@@ -13,7 +13,4 @@ export const FEATURE_FLAGS = {
 
   // Opción de agendar ceremonia en confirmaciones
   SCHEDULE_CEREMONY: true,
-
-  // Splash de música al inicio (comentado por ahora)
-  // SPLASH_MUSIC: true,
 } as const;

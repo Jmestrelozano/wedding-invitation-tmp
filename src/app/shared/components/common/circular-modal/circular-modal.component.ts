@@ -12,7 +12,6 @@ import { CONFIRMATION_COPY } from '../../../constants/copy/confirmation.constant
 export class CircularModalComponent {
   closeLabel = CONFIRMATION_COPY.close;
   @Input() show = false;
-  @Input() iconPath?: string;
   @Input() title: string = '';
   @Output() close = new EventEmitter<void>();
 

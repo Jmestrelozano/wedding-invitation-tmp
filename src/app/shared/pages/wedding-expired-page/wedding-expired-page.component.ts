@@ -95,15 +95,12 @@ export class WeddingExpiredPageComponent implements OnInit, OnDestroy {
       return;
     }
 
-    this.invitationStateService.setLoading(true);
     this.invitationService.getInvitationInfo(token).subscribe({
       next: (response) => {
         this.invitationStateService.setInvitationData(response);
-        this.invitationStateService.setLoading(false);
       },
       error: () => {
         this.invitationStateService.setError(INVITATION_MESSAGES.loadError);
-        this.invitationStateService.setLoading(false);
       },
     });
   }

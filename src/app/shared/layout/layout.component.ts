@@ -40,8 +40,6 @@ export class LayoutComponent implements OnInit {
 
   isLoading = true;
   modalDismissed = false;
-  showContent = false;
-  bounce = false;
   welcome = ENTRANCE_COPY;
   weddingInfo = WEDDING_INFO;
 
@@ -62,14 +60,12 @@ export class LayoutComponent implements OnInit {
     setTimeout(() => {
       if (this.isLoading) {
         this.isLoading = false;
-        this.showContent = true;
         this.enableScroll();
       }
     }, MAX_LOADER_MS);
 
     setTimeout(() => {
       this.isLoading = false;
-      this.showContent = true;
       this.disableScroll();
     }, this.minTime);
 

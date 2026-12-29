@@ -7,7 +7,6 @@ import { MODEL_01_INFO } from '../../../../constants/copy/m01.constant';
   standalone: true,
   imports: [CommonModule],
   templateUrl: './content-tips-modal.component.html',
-  styleUrl: './content-tips-modal.component.css',
 })
 export class ContentTipsModalComponent {
   tipsContent = MODEL_01_INFO.modals.tipsAndNotes.description;

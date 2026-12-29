@@ -11,7 +11,6 @@ import { observeOnceVisible } from '../../shared/utils/observe-once-visible';
   standalone: true,
   imports: [CommonModule, LottieComponent],
   templateUrl: './m01-gifts.component.html',
-  styleUrl: './m01-gifts.component.css',
 })
 export class M01GiftsComponent implements OnInit, OnDestroy {
   @ViewChild('lottieContainer', { static: false }) lottieContainer!: ElementRef;

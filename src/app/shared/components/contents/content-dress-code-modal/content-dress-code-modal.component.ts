@@ -7,7 +7,6 @@ import { MODEL_01_INFO } from '../../../../constants/copy/m01.constant';
   standalone: true,
   imports: [CommonModule],
   templateUrl: './content-dress-code-modal.component.html',
-  styleUrl: './content-dress-code-modal.component.css',
 })
 export class ContentDressCodeModalComponent {
   dressCodeContent = MODEL_01_INFO.modals.dressCode.description;

@@ -24,27 +24,9 @@
   font-style: normal;
 }
 
-@font-face {
-  font-family: 'Great Vibes';
-  src: url('./assets/fonts/GreatVibes-Regular.ttf') format('truetype');
-  font-weight: normal;
-  font-style: normal;
-  font-display: swap;
-}
-
 @theme {
   --font-light: 'Open Sans Light', sans-serif;
   --font-cookie: 'Cookie', cursive;
-  --font-script: 'Great Vibes', cursive;
-
-  /* forest: #4A6360 */
-  --color-forest: #4A6360;
-
-  /* sage: #81948B */
-  --color-sage: #81948B;
-
-  /* mint: #C6D7CF */
-  --color-mint: #C6D7CF;
 
   /* linen: #FAF7F3 */
   --color-linen: #FAF7F3;
@@ -54,12 +36,6 @@
 
   /* stone: #868686 */
   --color-stone: #868686;
-
-  /* gold: #BFA880 */
-  --color-gold: #BFA880;
-
-  /* gold-dark: #8B6F4A - versión más oscura para mejor contraste */
-  --color-gold-dark: #8B6F4A;
 
   --color-primary: var(--theme-primary);
   --color-primary-dark: var(--theme-primary-dark);
@@ -125,14 +101,12 @@
 :root {
   font-family: "Open Sans", "sans-serif";
   --theme-banner-home-waves: url("assets/generated/active/images/banner-home/img_ondas01.svg");
-  --theme-banner-instagram-bg: url("assets/images/banner-instagram/banner.jpeg");
   --theme-banner-instagram-top-waves: url("assets/generated/active/images/banner-instagram/img_ondas05.svg");
   --theme-banner-instagram-bottom-waves: url("assets/generated/active/images/banner-instagram/img_ondas06.svg");
   --theme-event-card-belt-left: url("assets/generated/active/images/event-scheduler/img_cinta01.svg");
   --theme-event-card-belt-right: url("assets/generated/active/images/event-scheduler/img_cinta02.svg");
   --theme-countdown-circle: url("assets/generated/active/images/event-scheduler/img_circuloContador01.svg");
   --theme-event-schedule-waves: url("assets/generated/active/images/event-scheduler/img_ondas02.svg");
-  --theme-event-schedule-lines: url("assets/generated/active/images/event-scheduler/img_lineas01.svg");
   --theme-instructions-waves-top: url("assets/generated/active/images/instructions/img_ondas03.svg");
   --theme-instructions-waves-bottom: url("assets/generated/active/images/instructions/img_ondas04.svg");
 }
