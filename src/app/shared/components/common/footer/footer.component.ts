@@ -6,7 +6,6 @@ import { SITE_CREDIT } from '../../../constants/copy/site-credit.constant';
   standalone: true,
   imports: [],
   templateUrl: './footer.component.html',
-  styleUrl: './footer.component.css'
 })
 export class FooterComponent {
   readonly credit = SITE_CREDIT;

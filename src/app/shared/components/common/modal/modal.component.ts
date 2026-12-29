@@ -7,7 +7,6 @@ import { CONFIRMATION_COPY } from '../../../constants/copy/confirmation.constant
   standalone: true,
   imports: [CommonModule],
   templateUrl: './modal.component.html',
-  styleUrl: './modal.component.css',
 })
 export class ModalComponent {
   closeLabel = CONFIRMATION_COPY.close;

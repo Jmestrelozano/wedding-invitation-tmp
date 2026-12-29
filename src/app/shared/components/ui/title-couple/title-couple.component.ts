@@ -6,7 +6,6 @@ import { Component, Input } from '@angular/core';
   standalone: true,
   imports: [CommonModule],
   templateUrl: './title-couple.component.html',
-  styleUrl: './title-couple.component.css',
 })
 export class TitleCoupleComponent {
   @Input() name_wife = '';

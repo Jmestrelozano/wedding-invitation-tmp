@@ -44,7 +44,6 @@ export const WEDDING_INFO = {
       address: 'Tv. 73, Los Alpes, Cartagena de Indias, Bolívar',
       location: 'Tv.+73,+Los+Alpes,+Cartagena+de+Indias,+Bolívar',
       date: 'Sábado 12 de Septiembre - 16:00',
-      animationPath: 'assets/animations/rings.json',
       mapsUrl:
         'https://www.google.com/maps/place/Parroquia+Cristo+Sacerdote+-+Los+Alpes/@10.3966981,-75.4813256,17z/data=!3m1!4b1!4m6!3m5!1s0x8ef625caadc0d713:0x5c81f0948bd2590e!8m2!3d10.3966981!4d-75.4813256!16s%2Fg%2F1ydddld33?entry=ttu&g_ep=EgoyMDI2MDIxNy4wIKXMDSoASAFQAw%3D%3D',
       calendarUrl:
@@ -57,7 +56,6 @@ export const WEDDING_INFO = {
       address: 'Tv. 74 #31C-59, Los Alpes, Cartagena de Indias, Bolívar',
       location: 'Tv.+74+%2331C-59,+Los+Alpes,+Cartagena+de+Indias,+Bolívar',
       date: 'Sábado 12 de Septiembre - 19:30',
-      animationPath: 'assets/animations/party.json',
       mapsUrl:
         'https://www.google.com/maps/place/LOS+ALPES+Social+Hall/data=!4m2!3m1!1s0x0:0x63d05aebcd7f42ff?sa=X&ved=1t:2428&ictx=111',
       calendarUrl:
@@ -116,20 +114,5 @@ export const WEDDING_INFO = {
         full: 'https://images.unsplash.com/photo-1469371670807-013ccf25f16a?w=1200&q=80',
       },
     ],
-  },
-
-  // Animaciones Lottie
-  animations: {
-    arrowContinue: ACTIVE_THEME.animations.arrowContinue,
-    heartPulse: ACTIVE_THEME.animations.heartPulse,
-    camera: ACTIVE_THEME.animations.camera,
-    gift: ACTIVE_THEME.animations.gift,
-    instagram: ACTIVE_THEME.animations.instagram,
-    music: ACTIVE_THEME.animations.music,
-    sounds: ACTIVE_THEME.animations.sounds,
-    dress: ACTIVE_THEME.animations.dress,
-    tips: ACTIVE_THEME.animations.tips,
-    rings: ACTIVE_THEME.animations.rings,
-    party: ACTIVE_THEME.animations.party,
   },
 } as const;

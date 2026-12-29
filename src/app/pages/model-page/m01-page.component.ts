@@ -129,18 +129,15 @@ export class M01PageComponent implements OnInit, OnDestroy {
 
       if (invitation_token) {
         this.invitationLoadPending = true;
-        this.invitationStateService.setLoading(true);
         this.invitationStateService.setError(null);
 
         this.invitationService.getInvitationInfo(invitation_token).subscribe({
           next: (response) => {
             this.invitationStateService.setInvitationData(response);
-            this.invitationStateService.setLoading(false);
           },
           error: (error) => {
             console.error('Error al cargar datos de invitación:', error);
             this.invitationStateService.setError(INVITATION_MESSAGES.loadError);
-            this.invitationStateService.setLoading(false);
             this.invitationLoadPending = false;
 
             if (this.welcomeAccepted) {

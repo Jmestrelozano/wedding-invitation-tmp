@@ -341,37 +341,31 @@ src/app/themes/template-<nombre>.theme.ts
 src/app/themes/theme.types.ts
 ```
 
-3. Registra el tema en:
-
-```text
-src/app/themes/themes.ts
-```
-
-4. Agrega el tema en `THEMES` dentro de:
+3. Agrega el tema en `THEMES` dentro de:
 
 ```text
 scripts/select-theme.js
 ```
 
-5. Agrega el mapeo de colores para SVG y Lottie en `THEME_COLOR_MAPS` dentro de:
+4. Agrega el mapeo de colores para SVG y Lottie en `THEME_COLOR_MAPS` dentro de:
 
 ```text
 scripts/generate-theme-assets.js
 ```
 
-6. Agrega un script opcional en `package.json`:
+5. Agrega un script opcional en `package.json`:
 
 ```json
 "theme:nuevo": "node scripts/select-theme.js hojas-nuevo"
 ```
 
-7. Ejecuta el selector:
+6. Ejecuta el selector:
 
 ```bash
 npm run theme:nuevo
 ```
 
-8. Verifica visualmente que los assets generados correspondan al nuevo tema.
+7. Verifica visualmente que los assets generados correspondan al nuevo tema.
 
 ## Build, Pruebas Y Verificacion
 
